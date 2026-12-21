@@ -1,29 +1,14 @@
-CashFlow Personal Edition — v0.3.5.2
-Pre-native acceptance build
-
+CASHFLOW PERSONAL EDITION — v0.3.5.2, Corrected Build A
 Your money. Your terms.
-Track accurately. Learn continuously. Guide intelligently. Empower financially.
 
-INSTALLATION
-1. In the currently installed CashFlow, create an independent private JSON backup and confirm the file is accessible outside browser storage.
-2. Extract this ZIP. Upload index.html, sw.js and README.txt to the root of the existing GitHub Pages repository. The other four files are unchanged from v0.3.5.1.
-3. Commit to the same branch and allow GitHub Pages to deploy. Close and reopen the installed PWA; refresh the GitHub Pages URL in Chrome if required. Never uninstall or clear browser data to force an update without a verified backup.
-4. Confirm version 0.3.5.2 in About and verify account balances, transactions, recurring records and preferences. Keep the previous v0.3.5.1 files available for rollback.
-5. Never upload personal JSON backups or personal financial exports to a public repository.
+DEPLOYMENT
+Back up your active records to a private JSON file before updating. Extract the ZIP. Upload index.html, sw.js, README.txt, and User_Guide.pdf to the existing GitHub repository root in the same commit. All eight files may also be uploaded together. Do not upload private backups. Do not uninstall the existing PWA or clear browser storage. The app version remains 0.3.5.2; the service-worker cache identifier changes to cashflow-v0352-reissue-a.
 
-WHAT CHANGED
-- Consistent main-page header and grouped icon menu; logo returns home; larger close and date arrows.
-- First-row and reverse transaction ordering fixes; layered category and subcategory management with historical-use archiving.
-- Financial Intelligence outlook chart, individual account shortage guidance, meaningful active goal analysis, historical coaching and education preferences.
-- Independent Budgets and What-If pages, suggested budgets with explicit approval, target-date and forecast-based goal contribution estimates.
-- Five report displays and multi-sheet styled XLSX exports, CSV report ZIP and complete active-data JSON backup. Date ranges, account selection and export preview.
-- Account-specific reconciliation review, statement balance comparison, review history and CSV import.
-- Automatic Local Backup terminology, custom/unlimited copy retention, local backup management, privacy explanations, expanded in-app notifications, restore/reset safeguards.
-- Searchable instructional guide, FAQ, printable guide, mission statement and updated What's New.
-
-DATA AND LIMITATIONS
-The existing localStorage key cashflow-v1 and version-1 active data structure are retained. New preferences and records are additive. The application does not access your bank or make transfers. All forecasts are estimates that depend on the records entered. Historical coaching uses local rules, not external AI. Savings strategy and goal planning are modeled approximations. Monthly Safe-to-Spend covers remaining calendar days; views overlap and are not additive.
-Local backup copies are not independent files. Retention counts copies, not days; storage limits can prevent backup. JSON backs up active records and preferences, not every separate local recovery copy. External backups must be made manually. PWA background notifications, secure native authentication, encrypted storage, screenshot protection, biometric lock and home-screen widgets are not implemented. Statement import is CSV only; matching is exact-duplicate screening and manual review. Some advanced editor, report, planning and documentation requirements remain incomplete. See the separate verification report for specific limitations.
+CORRECTIVE SCOPE
+Individually titled, bulleted help for settings with relevant guide links; layered daily editors, validation, live currency formatting, account minimum balances, shared forecast, independent monitoring and forecast horizon, ranked payee suggestions and management, subcategory move and drag, expanded icon selection, selectable reports and seven graph types, optional Excel charts, exact planned goal dates, additional what-if scenarios, budget history and limited rollover, statement import and review, demonstration namespace, privacy masking, section reset and undo, foreground notification controls, backup encryption option, expanded documentation and offline User_Guide.pdf.
 
 VERIFICATION
-JavaScript syntax and ZIP integrity checks; 26 screen render checks; 19 scripted mobile-sized Chromium interaction/regression checks with fictional data and simulated storage. XLSX parsed with openpyxl. Device runtime, true PWA installation/update/offline caching, storage quota and actual user-data migration remain unverified. This is not a production-ready or approved final APK baseline. Perform acceptance tests before depending on it for real financial decisions.
+38 scripted checks passed in mobile-sized Chromium using fictional data and simulated browser storage, with no reported application JavaScript errors in these runs. All 26 main/settings screens rendered. Excel parser checks confirmed real workbook structure and two embedded charts. The ZIP contains no personal records. Actual Android install, real persistence, service worker/offline operation, encryption on a secure origin and device file pickers are not verified here. This is a corrective acceptance candidate, not a certified complete release.
+
+REMAINING LIMITS
+Native authentication, secure active storage, screenshot protection, widgets, reliable background notifications and unattended external-folder backups require native development. Encrypted file backup uses browser Web Crypto and needs a secure origin; round-trip testing was blocked in the development environment. Payee favorites and full editable autofill defaults, custom-colored vector icon coverage, stable subcategory IDs, linked recurring-transfer series editing, complete advanced adaptive learning/goal optimization and full long-term budget rollover remain incomplete. Statement matching requires manual review; bank-specific formats and recurring transfer matching are limited. Privacy masking does not encrypt records or conceal entry fields and exports. No complete application-wide visual/financial validation, multi-year performance or real-data migration certification has been completed. See the separately supplied verification report.
