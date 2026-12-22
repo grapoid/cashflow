@@ -1,14 +1,55 @@
-CASHFLOW PERSONAL EDITION — v0.3.5.2, Corrected Build A
-Your money. Your terms.
+CASHFLOW PERSONAL EDITION
+Version 0.3.6 | Validation Build A
+Final Pre-Native Validation Edition (candidate)
 
-DEPLOYMENT
-Back up your active records to a private JSON file before updating. Extract the ZIP. Upload index.html, sw.js, README.txt, and User_Guide.pdf to the existing GitHub repository root in the same commit. All eight files may also be uploaded together. Do not upload private backups. Do not uninstall the existing PWA or clear browser storage. The app version remains 0.3.5.2; the service-worker cache identifier changes to cashflow-v0352-reissue-a.
+INSTALL / UPDATE
+1. Save an independent, private JSON backup and verify it is available.
+2. Extract this ZIP. Upload index.html, sw.js, README.txt and User_Guide.pdf
+   to the existing application repository root, replacing the old files.
+   Alternatively upload all eight application files together.
+3. Open the deployed site and refresh it, then close and reopen CashFlow.
+   Check About for version 0.3.6. Do not uninstall or clear browser storage.
+4. Open Financial Intelligence > Review Account Setup (or the Home setup
+   prompt). Review all accounts before using Safe-to-Spend. Assign account
+   purpose, spending eligibility, warning preference, preferred balance,
+   any additional expenses not already recorded, optional monthly limit,
+   and the expected order of same-day payments and deposits.
+5. Confirm account balances and recurring schedules against your records.
 
-CORRECTIVE SCOPE
-Individually titled, bulleted help for settings with relevant guide links; layered daily editors, validation, live currency formatting, account minimum balances, shared forecast, independent monitoring and forecast horizon, ranked payee suggestions and management, subcategory move and drag, expanded icon selection, selectable reports and seven graph types, optional Excel charts, exact planned goal dates, additional what-if scenarios, budget history and limited rollover, statement import and review, demonstration namespace, privacy masking, section reset and undo, foreground notification controls, backup encryption option, expanded documentation and offline User_Guide.pdf.
+WHAT CHANGED
+Separate account forecasts and spending eligibility; distinct warnings for
+negative balances, same-day timing risks and preferred balances; traceable
+period-specific allowances; guided account setup; variable recurring income
+and expenses; until-paid-off schedules with actual balance confirmation;
+recurring deletion options; notification read/dismiss/open behavior; fixed
+navigation header; X-only bullet-based information popups; frequency labels;
+default subcategory bullets; editable payee defaults and budget rollover;
+updated offline User Guide.
 
-VERIFICATION
-38 scripted checks passed in mobile-sized Chromium using fictional data and simulated browser storage, with no reported application JavaScript errors in these runs. All 26 main/settings screens rendered. Excel parser checks confirmed real workbook structure and two embedded charts. The ZIP contains no personal records. Actual Android install, real persistence, service worker/offline operation, encryption on a secure origin and device file pickers are not verified here. This is a corrective acceptance candidate, not a certified complete release.
+IMPORTANT
+Forecasts depend on accurate, complete records. CashFlow does not connect to
+banks or move money. Daily, weekly and monthly allowances overlap and should
+not be added. Planning allowances assume spending is spread over the chosen
+period; large purchases need their own What-If check. Calendar recorded
+balances may differ from planning forecasts that include estimated expenses
+and exclude overdue unconfirmed income. Until-paid-off forecasts assume no
+additional interest or fees; update the actual amount owed after payments.
 
-REMAINING LIMITS
-Native authentication, secure active storage, screenshot protection, widgets, reliable background notifications and unattended external-folder backups require native development. Encrypted file backup uses browser Web Crypto and needs a secure origin; round-trip testing was blocked in the development environment. Payee favorites and full editable autofill defaults, custom-colored vector icon coverage, stable subcategory IDs, linked recurring-transfer series editing, complete advanced adaptive learning/goal optimization and full long-term budget rollover remain incomplete. Statement matching requires manual review; bank-specific formats and recurring transfer matching are limited. Privacy masking does not encrypt records or conceal entry fields and exports. No complete application-wide visual/financial validation, multi-year performance or real-data migration certification has been completed. See the separately supplied verification report.
+VALIDATION STATUS
+41 scripted checks passed; 25 main/settings screens rendered in simulated
+mobile Chromium. Independent reconstruction of a seven-account scenario
+matched daily minimum and ending balances to the cent. Ten deterministic
+scenario groups and 1,000 seeded randomized capacity-safety cases passed.
+Excel test workbook opened with 14 sheets and two charts. These are not
+installed Android tests. Device migration, offline service worker operation,
+secure-origin encrypted backup round trips, exhaustive financial edge cases,
+full app-wide proofreading and long-term performance still require validation.
+Advanced adaptive optimization, custom-colored vector icons and some prior
+requirements are not fully closed. APK-only security, widgets and background
+services remain separate. Do not rely exclusively on this validation build
+for actual spending decisions. See User_Guide.pdf and the separate release
+verification report.
+
+PRIVACY
+The ZIP contains application files only, not personal financial data.
+Never upload a personal backup to the public repository.
